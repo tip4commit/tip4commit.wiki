@@ -10,23 +10,6 @@
 
 ### installing tip4commit on GNU/linux
 
-* write a minimal ~/.ppcoin/ppcoin.conf
-```
-    mkdir ~/.ppcoin
-    echo "testnet=1"               >  ~/.ppcoin/ppcoin.conf
-    echo "listen=1"                >> ~/.ppcoin/ppcoin.conf
-    echo "server=1"                >> ~/.ppcoin/ppcoin.conf
-    echo "rpcuser=rpcuser"         >> ~/.ppcoin/ppcoin.conf
-    echo "rpcpassword=rpcpassword" >> ~/.ppcoin/ppcoin.conf
-```
-
-* download, extract, and execute the ppcoin daemon as described on the [ppcoin github wiki](https://github.com/ppcoin/ppcoin/wiki/Installation)
-```
-    wget http://downloads.sourceforge.net/project/ppcoin/0.4.0/ppcoin-0.4.0-linux.tar.gz
-    tar -xzf ./ppcoin-0.4.0-linux.tar.gz
-    ./ppcoin-0.4.0-linux/bin/`getconf LONG_BIT`/ppcoind
-```
-
 * fork this repo on github and clone your fork
 ```
     git clone https://github.com/YOUR_GITHUB_NICK/tip4commit.git
@@ -38,8 +21,6 @@
     cp ./config/config.yml.sample   ./config/config.yml
     cp ./config/database.yml.sample ./config/database.yml
 ```
-
-* edit the :username and :password associations of the :daemon hash in config/config.yml to match those in ppcoin.conf - NOTE: this is the bare minimum setup for front-end maintentnce - you will need to edit much more of this file if you plan to work on features such as registrations , github hooks , transactions , notifications , etc
 
 * to allow registrations without configuring the mailer you can comment out the devise :confirmable module requirement in app/models/user.rb (be sure to uncomment it again before you commit)
 ```
