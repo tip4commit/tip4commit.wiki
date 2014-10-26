@@ -1,5 +1,4 @@
 ### contribution guidelines
-`ATTN: ADMINS - plz review these and/or add your own - following are some reasonable suggestions i would reccommend for keeping the project on track -->`
 * be DRY and OOP where ever possible
 * use ruby code conventions (two space indents, underscore variable names , question mark boolean methods, etc)
 * all rspec and cucumber tests should be passing green before commtting
@@ -22,7 +21,7 @@
     cp ./config/database.yml.sample ./config/database.yml
 ```
 
-* to allow registrations without configuring the mailer you can comment out the devise :confirmable module requirement in app/models/user.rb (be sure to uncomment it again before you commit)
+* to allow unconfirmed registrations without configuring the mailer you can comment out the devise :confirmable module requirement in app/models/user.rb (be sure to uncomment it again before you commit)
 ```
   devise :database_authenticatable, :registerable, :recoverable,
          :rememberable, :trackable, :validatable # , :confirmable
@@ -40,3 +39,18 @@
     bundle exec rake spec
     bundle exec rake cucumber
 ```
+
+### create a user account and project
+* create a user account in the usual way (and confirm if you have not commented out the devise :confirmable module)
+* add a project by browsing to the /projects and entering the project url in the serach field
+```
+    e.g. https://github.com/tip4commit/tip4commit
+```
+* at this point you be on the newly created project page but there will be no way to configure it yet
+* run the background worker then reload the project page
+```
+    bundle exec rails runner "BitcoinTipper.work"
+```
+* you should now see a "change project settings" button
+* click the "change project settings" button and you should now see the project settings page
+* "branch" determines for which project branch tips are offered
