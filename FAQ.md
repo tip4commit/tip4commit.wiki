@@ -26,4 +26,4 @@ We send emails only to public email addresses of contributors who received tips 
 
 Email recipient can explicitly unsubscribe or just ignore the message.
 
-If there is any victim of our spam please create a ticket at github with facts. So far most of the criticism comes from people who never got a satoshi a single email from us!
+If there is any victim of our spam please create a ticket at github with facts. So far most of the criticism comes from people who never got a single email from us!
