@@ -14,7 +14,7 @@ If somebody wants to reward independent contributors of random opensource projec
 
 > Why do you spam people?
 
-We do not spam and never intended to. Perhaps in early days of the projects we sent out disturbing notifications about microdonations, but that was fixed long ago, just see the algorithm here: https://github.com/tip4commit/tip4commit/blob/master/app/models/tip.rb#L115-L126
+We do not spam and never intended to. Perhaps in early days of the project we sent out disturbing notifications about microdonations, but that was fixed long ago, just see the algorithm here: https://github.com/tip4commit/tip4commit/blob/master/app/models/tip.rb#L115-L126
 
 We send emails only to public email addresses of contributors who received tips for their contribution and only when ALL of the following conditions are met:
 
