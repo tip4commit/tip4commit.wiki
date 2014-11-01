@@ -11,3 +11,19 @@ Funds that are not claimed during 30 days get returned back to the donation pool
 Sorry, there is no such feature yet. Initially we thought that project owners have nothing to do with our project. Now there is a question.
 
 If somebody wants to reward independent contributors of random opensource project, does he or she needs a permission from project maintainers? Should the project maintainers have the power over economic activities of other people?
+
+> Why do you spam people?
+
+We do not spam and never intended to. Perhaps in early days of the projects we sent out disturbing notifications about microdonations, but that was fixed long ago, just see the algorithm here: https://github.com/tip4commit/tip4commit/blob/master/app/models/tip.rb#L115-L126
+
+We send emails only to public email addresses of contributors who received tips for their contribution and only when ALL of the following conditions are met:
+
+* contributor's balance is above the threshold
+* contributor didn't specify his or her withdrawal address
+* contributor didn't unsubscribe
+* contributor wasn't notified during last 30 days (if contributor doesn't specify bitcoin address during 30 days, tips will be returned to donation pool anyway)
+* project maintainer didn't disable notification for contributors of his or her project
+
+Email recipient can explicitly unsubscribe or just ignore the message.
+
+If there is any victim of our spam please create a ticket at github with facts. So far most of the criticism comes from people who never got a satoshi a single email from us!
