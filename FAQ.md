@@ -1,12 +1,20 @@
 > What is Tip4Commit?
 
-Tip4Commit is a service that collects bitcoin donations to open source projects and uses them to tip developers for their contributions.
+Tip4Commit is a service that collects bitcoin donations and uses them to tip developers for their commits to open source projects.
 
 > What happens to unclaimed tips (if recipient doesn't sign in and specify his/her bitcoin address)?
 
-We tip only thos developers who signed in to tip4commit. Funds that are not claimed during 30 days get returned back to the donation pool of the project
+We tip only those developers who signed in to tip4commit. Funds that are not claimed during 30 days get returned back to the donation pool of the funded project.
 
 > How can I remove my project from tip4commit?
+
+New answer:
+
+Just create an issue (similar to https://github.com/tip4commit/tip4commit/issues/173) and we'll remove it.
+
+Also there is an ongoing discussion whether it is ethical or even legal to add projects to our list without their prior consent. Perhaps we'll switch to opt-in as suggested in https://github.com/tip4commit/tip4commit/issues/152.
+
+Old answer:
 
 Sorry, there is no such feature yet. Initially we thought that project owners have nothing to do with our project. Now there is a question. (https://github.com/tip4commit/tip4commit/issues/152)
 
