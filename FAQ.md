@@ -4,7 +4,7 @@ Tip4Commit is a service that collects bitcoin donations and uses them to tip dev
 
 > What happens to unclaimed tips (if recipient doesn't sign in and specify his/her bitcoin address)?
 
-We tip only those developers who signed in to tip4commit. Funds that are not claimed during 30 days get returned back to the donation pool of the funded project.
+We tip only those developers who signed in to tip4commit and contributed to the funded project. Funds that are not claimed during 30 days get returned back to the donation pool of that project.
 
 > How can I remove my project from tip4commit?
 
