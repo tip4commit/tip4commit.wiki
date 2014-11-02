@@ -12,7 +12,7 @@ New answer:
 
 Just create an issue (similar to https://github.com/tip4commit/tip4commit/issues/173) and we'll remove it.
 
-Also there is an ongoing discussion whether it is ethical or even legal to add projects to our list without their prior consent. Perhaps we'll switch to opt-in as suggested in https://github.com/tip4commit/tip4commit/issues/152.
+Also there is an ongoing discussion whether it is ethical or even legal to add projects to our list without prior consent of the project maintainers. Perhaps we'll switch to opt-in as suggested in https://github.com/tip4commit/tip4commit/issues/152.
 
 Old answer:
 
