@@ -16,7 +16,7 @@ If somebody wants to reward independent contributors of random opensource projec
 
 New answer:
 
-We temporary disabled email notifications (see https://github.com/tip4commit/tip4commit/issues/152#issuecomment-61383068).
+We disabled email notifications. We don't create users automatically, only those who signed in to tip4commit will receive tips without any notifications.
 
 Old answer:
 
