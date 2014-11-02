@@ -16,7 +16,7 @@ If somebody wants to reward independent contributors of random opensource projec
 
 New answer:
 
-We disabled email notifications. We don't create users automatically, only those who signed in to tip4commit will receive tips without any notifications.
+We disabled email notifications. We don't create users automatically, only those who signed in to tip4commit and specified their bitcoin address will receive tips.
 
 Old answer:
 
