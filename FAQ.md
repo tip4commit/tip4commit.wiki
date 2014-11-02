@@ -8,7 +8,7 @@ Funds that are not claimed during 30 days get returned back to the donation pool
 
 > How can I remove my project from tip4commit?
 
-Sorry, there is no such feature yet. Initially we thought that project owners have nothing to do with our project. Now there is a question.
+Sorry, there is no such feature yet. Initially we thought that project owners have nothing to do with our project. Now there is a question. #152 #155
 
 If somebody wants to reward independent contributors of random opensource project, does he or she needs a permission from project maintainers? Should project maintainers have the power over economic activities of other people?
 
