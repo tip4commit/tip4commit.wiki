@@ -1,6 +1,6 @@
 > What is Tip4Commit?
 
-Tip4Commit is a service that collects bitcoin donations and uses them to tip developers for their commits to open source projects.
+Tip4Commit is a service that collects bitcoin donations and uses them to tip developers for their commits to open source projects chosen by bitcoin donors.
 
 > What happens to unclaimed tips (if recipient doesn't sign in and specify his/her bitcoin address)?
 
