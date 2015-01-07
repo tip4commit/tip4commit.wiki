@@ -42,7 +42,7 @@
 
 ### create a user account and project
 * create a user account in the usual way (and confirm if you have not commented out the devise :confirmable module)
-* add a project by browsing to the /projects and entering the project url in the serach field
+* add a project by browsing to the /projects and entering the project url in the search field
 ```
     e.g. https://github.com/tip4commit/tip4commit
 ```
