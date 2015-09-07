@@ -7,7 +7,7 @@
 * commits bulding toward distinct features should be in separate pull requests (use feature branches)
 * it should be clear from the extended commit message and pull request discussion as to which feature each commit is bulding toward
 
-### installing tip4commit on GNU/linux
+### installing and running tip4commit on GNU/linux
 
 * fork this repo on github and clone your fork
 ```
@@ -38,6 +38,10 @@
 ```
     bundle exec rake spec
     bundle exec rake cucumber
+```
+* start server
+```
+    rails server
 ```
 
 ### create a user account and project
