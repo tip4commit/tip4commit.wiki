@@ -1,11 +1,11 @@
 ### Contribution guidelines
 * be DRY and OOP where ever possible
 * use ruby code conventions (two space indents, underscore variable names , question mark boolean methods, etc)
-* all rspec and cucumber tests should be passing green before commtting
-* there should exist tests excersizing all new functionality
+* all rspec and cucumber tests should be passing green before committing
+* there should exist tests exercising all new functionality
 * the first line of commit messages should generally be brief and concise (< ~60 characters)
-* commits bulding toward distinct features should be in separate pull requests (use feature branches)
-* it should be clear from the extended commit message and pull request discussion as to which feature each commit is bulding toward
+* commits building toward distinct features should be in separate pull requests (use feature branches)
+* it should be clear from the extended commit message and pull request discussion as to which feature each commit is building toward
 
 ### Installing and running tip4commit on GNU/Linux
 
@@ -50,8 +50,8 @@ rails server
 ```
 e.g. https://github.com/tip4commit/tip4commit
 ```
-* At this point you be on the newly created project page but there will be no way to configure it yet
-* Run the background worker then reload the project page
+* At this point you will be on the newly created project page but there will be no way to configure it yet
+* Run the background worker and then reload the project page
 ```
 bundle exec rails runner "BitcoinTipper.work"
 ```
